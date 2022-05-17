@@ -50,7 +50,8 @@
 
     Generate a folium map, depicting coverage of the city with public transport stops.
 
-![coverage](https://github.com/TimKozak/Lviv_Transport/tree/main/images/coverage.jpg)
+<img src="https://github.com/TimKozak/Lviv_Transport/blob/main/images/coverage.png" width="400" />
+
 
 ### [display_traffic.py](https://github.com/TimKozak/Lviv_Transport/blob/main/tools/graph_tools/display_traffic.py)
 
@@ -62,7 +63,7 @@
 
     Display traffic based on traffic points from <datalist> on the folium map <map>.
 
-![display_traffic](https://github.com/TimKozak/Lviv_Transport/tree/main/images/display_traffic.jpg)
+<img src="https://github.com/TimKozak/Lviv_Transport/blob/main/images/display_traffic.png" width="400" />
 
 
 
@@ -74,7 +75,7 @@
 
     Given a set of coordinates generates a k-minute-walk coverage map built from isochrones.
 
-![isochrones](https://github.com/TimKozak/Lviv_Transport/tree/main/images/isochrones.jpg)
+<img src="https://github.com/TimKozak/Lviv_Transport/blob/main/images/isochrones.jpg" width="400" />
 
 ### [retrieve_routes.py]()
 
