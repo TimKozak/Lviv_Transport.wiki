@@ -1,5 +1,12 @@
 ## tools/data_tools
 
+### [missed_coord_generators/find_missing_coords.py](https://github.com/TimKozak/Lviv_Transport/blob/main/tools/data_tools/missed_coord_generators/find_missing_coords.py)
+Functions contained in the module allow to find missing coordinates for public transport stops in the data.
+
+
+### [missed_coord_generators/fill_missing_coords.py](https://github.com/TimKozak/Lviv_Transport/blob/main/tools/data_tools/missed_coord_generators/fill_missing_coords.py)
+Functions contained in the module allow to fill missing coordinates for public transport stops in the data.
+
 ### [build_routes.py](https://github.com/TimKozak/Lviv_Transport/blob/main/tools/data_tools/build_routes.py)
 
 - get_transporters_from_mp()
@@ -26,10 +33,36 @@
 
     Extracts all routes together with their stations.
 
-### [fill_missed_coordinates.py](https://github.com/TimKozak/Lviv_Transport/blob/main/tools/data_tools/fill_missed_coords.py)
+### [json_generator.py](https://github.com/TimKozak/Lviv_Transport/blob/main/tools/data_tools/json_generator.py)
+- read_file(filename)
 
-...
+    Get information from csv file as a list.
 
+- generate_coord_view_json(rows)
+
+    Generates a view on unique coordinates.
+
+- generate_route_view_json(rows)
+
+    Generates a view on unique stations.
+
+- stations_without_coords(stations_dict)
+
+    Finds stations without coordinates.
+
+
+### [route_json.py](https://github.com/TimKozak/Lviv_Transport/blob/main/tools/data_tools/route_json.py)
+
+- find_stops(dct, df)
+- find_within_10m(x, y, df)
+- get_df_lst(filename="stop3.csv")
+
+### [shapes_converter.py](https://github.com/TimKozak/Lviv_Transport/blob/main/tools/data_tools/shapes_converter.py)
+
+- read_file(filename)
+- convert_shapes_to_json(shapes)
+
+The above functions convert data from csv into json format.
 
 
 <hr>
