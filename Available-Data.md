@@ -75,7 +75,7 @@ Structure:
 
 ***
 
-### [Stations](https://github.com/TimKozak/Lviv_Transport/blob/main/jsons/traffic)
+### [Traffic](https://github.com/TimKozak/Lviv_Transport/blob/main/jsons/traffic)
 Traffic records of Lviv Public Transport Network - [response_traffic.json](https://github.com/TimKozak/Lviv_Transport/blob/main/jsons/traffic/response_traffic.json)
 
 Structure:
