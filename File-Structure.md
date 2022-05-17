@@ -35,8 +35,6 @@
     │   ├── route_json.py
     │   └── shapes_converter.py
     └── graph_tools
-        ├── __pycache__
-        │   └── retrieve_routes.cpython-310.pyc
         ├── build_graph.py
         ├── coverage.py
         ├── display_traffic.py
@@ -46,3 +44,5 @@
         ├── retrieve_traffic.py
         └── route_isochrones.py
 ```
+
+### Look at [Available Functions](https://github.com/TimKozak/Lviv_Transport/wiki/Available-Functions) and [Available Data](https://github.com/TimKozak/Lviv_Transport/wiki/Available-Data) for more information on every module or file
