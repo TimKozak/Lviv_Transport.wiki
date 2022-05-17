@@ -1,4 +1,4 @@
-# tools/data_tools
+## tools/data_tools
 
 ### [missed_coord_generators/find_missing_coords.py](https://github.com/TimKozak/Lviv_Transport/blob/main/tools/data_tools/missed_coord_generators/find_missing_coords.py)
 Functions contained in the module allow to find missing coordinates for public transport stops in the data.
@@ -69,7 +69,7 @@ The above functions convert data from csv into json format.
 
 <hr>
 
-# tools/graph_tools
+## tools/graph_tools
 
 ### [build_graph.py](https://github.com/TimKozak/Lviv_Transport/blob/alina/tools/graph_tools/build_graph.py)
 
