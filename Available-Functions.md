@@ -89,11 +89,11 @@ The above functions build a technical graph of the public transport routes.
 
 ### [display_traffic.py](https://github.com/TimKozak/Lviv_Transport/blob/main/tools/graph_tools/display_traffic.py)
 
-- generate_map(n: int)
+- generate_map(n)
 
     Generate a folium map, depicting coverage of the city with traffic, based on the coordinates of the public transport stops of each route.
 
-- display_traffic(datalist: list, map)
+- display_traffic(datalist, map)
 
     Display traffic based on traffic points from <datalist> on the folium map <map>.
 
@@ -153,6 +153,78 @@ for point in points:
 
 <hr>
 
-# models/graph
+## models/graph
 
-...
+### [construct_graph.py](https://github.com/TimKozak/Lviv_Transport/blob/main/models/graph/construct_graph.py)
+
+- read_routes(path_to_file)
+- change_keys(data, direction="forward")
+- get_id_from_station_name(station_name)
+- create_graph(data)
+
+The above functions create a weighted graph, where every node is a public transport stop, and every edge is a path between them.
+
+- check_optimality_of_routes(graph, routes)
+
+    Checks how optimal the routes are by comparing them to the best routes found by dijkstra algorithm.
+
+- compare_dijkstra_with_direct(graph, route, station)
+
+    Compares existing routes with the ones found by dijkstra.
+
+### [edge.py](https://github.com/TimKozak/Lviv_Transport/blob/main/models/graph/edge.py)
+
+```
+class Edge:
+    start: StationNode
+    end: StationNode
+    weight: float = 1
+```
+
+The above class represents edges in the transport graph.
+
+### [location.py](https://github.com/TimKozak/Lviv_Transport/blob/main/models/graph/location.py)
+
+```
+class Location:
+    lat: float = 0.0
+    long: float = 0.0
+```
+
+The above class represents locations in the transport graph.
+
+### [node.py](https://github.com/TimKozak/Lviv_Transport/blob/main/models/graph/node.py)
+
+```
+class StationNode:
+    location: Location
+    name: str = None
+```
+
+The above class represents station nodes in the transport graph.
+
+### [transport_graph.py](https://github.com/TimKozak/Lviv_Transport/blob/main/models/graph/transport_graph.py)
+
+```
+class TransportGraph
+```
+
+The above class represents the overall transport system graph, having the following methods:
+
+- _process_edges(self, edges)
+
+    Processes the edges, returning the adjacency list and the list of all stations.
+
+- check_connectivity(self)
+
+    Checks connectivity of the graph.
+
+- _dfs(self, visited, station)
+
+   Performs DFS (depth-first search) on the graph.
+
+- _dijkstra(self, start)
+
+    Performs Dijkstra algorithm on the graph.
+
+
