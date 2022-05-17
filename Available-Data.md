@@ -1,4 +1,4 @@
-## CSVs
+# [CSVs](https://github.com/TimKozak/Lviv_Transport/tree/main/data)
 
 ### [shape.csv](https://github.com/TimKozak/Lviv_Transport/blob/main/data/shape.csv)
 Shape of Lviv Public Transport Network
@@ -11,11 +11,46 @@ Columns:
 
 ***
 
-### [shape.csv](https://github.com/TimKozak/Lviv_Transport/blob/main/data/shape.csv)
-Shape of Lviv Public Transport Network
+### [stations.csv](https://github.com/TimKozak/Lviv_Transport/blob/main/data/stations.csv)
+Stations of Lviv Public Transport Network (with route directions)
 Columns: 
-* shape_id - Route ID
-* shape_pt_lat - Latitude of points on a route
-* shape_pt_lon - Longitude of points on a route
-* shape_pt_sequence - Order number within a route
-* shape_dist_traveled - Distance between the first element of route and current
+* route_number - Route ID
+* name - Station name
+* street - Street full address
+* latitude - Latitude of a station
+* longitude - Longitude of a station
+* odd - Boolean identifier of the direction of a route
+* district - District where the station is located
+
+***
+
+### [stops.csv](https://github.com/TimKozak/Lviv_Transport/blob/main/data/stops.csv)
+Stations of Lviv Public Transport Network (with codes)
+Columns: 
+* stop_code - Route ID
+* stop_name - Station name
+* stop_desc - Street full address
+* latitude - Latitude of a station
+* longitude - Longitude of a station
+
+***
+
+# [JSONs](https://github.com/TimKozak/Lviv_Transport/tree/main/jsons)
+
+### [Shapes](https://github.com/TimKozak/Lviv_Transport/blob/main/jsons/shapes)
+Shape of Lviv Public Transport Network including
+* Odd routes - [shapes_routes_odd.json](https://github.com/TimKozak/Lviv_Transport/blob/main/jsons/shapes/shapes_routes_odd.json)
+* Even routes - [shapes_routes_even.json](https://github.com/TimKozak/Lviv_Transport/blob/main/jsons/shapes/shapes_routes_even.json)
+* All routes - [shapes_routes_all.json](https://github.com/TimKozak/Lviv_Transport/blob/main/jsons/shapes/shapes_routes_all.json)
+* Pure shapes - [pure_shapes.json](https://github.com/TimKozak/Lviv_Transport/blob/main/jsons/shapes/pure_shapes.json)
+
+`
+{
+  route_number (string): [
+    latitude (float)
+    longitude (float)
+    distance_traveled (float)
+    station_name (null / str)
+    ]
+}
+`
