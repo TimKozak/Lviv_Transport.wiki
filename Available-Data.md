@@ -38,12 +38,37 @@ Columns:
 # [JSONs](https://github.com/TimKozak/Lviv_Transport/tree/main/jsons)
 
 ### [Shapes](https://github.com/TimKozak/Lviv_Transport/blob/main/jsons/shapes)
-Shape of Lviv Public Transport Network including
+Shape of Lviv Public Transport Network including:
 * Odd routes - [shapes_routes_odd.json](https://github.com/TimKozak/Lviv_Transport/blob/main/jsons/shapes/shapes_routes_odd.json)
 * Even routes - [shapes_routes_even.json](https://github.com/TimKozak/Lviv_Transport/blob/main/jsons/shapes/shapes_routes_even.json)
 * All routes - [shapes_routes_all.json](https://github.com/TimKozak/Lviv_Transport/blob/main/jsons/shapes/shapes_routes_all.json)
 * Pure shapes - [pure_shapes.json](https://github.com/TimKozak/Lviv_Transport/blob/main/jsons/shapes/pure_shapes.json)
 
+Structure:
 `
 { route_number (string) : [ latitude (float), longitude (float), distance_traveled (float), station_name (null / str) ] }
 `
+
+***
+
+### [Stations](https://github.com/TimKozak/Lviv_Transport/blob/main/jsons/stations)
+Stations of Lviv Public Transport Network including:
+* Odd stations - [routes_odd.json](https://github.com/TimKozak/Lviv_Transport/blob/main/jsons/shapes/routes_odd.json)
+* Even stations - [routes_even.json](https://github.com/TimKozak/Lviv_Transport/blob/main/jsons/shapes/routes_even.json)
+Structure:
+`
+{ route_number (str) : [ station_name (str), station_name (str), ... ] }
+`
+* All routes by stations - [routes_all.json](https://github.com/TimKozak/Lviv_Transport/blob/main/jsons/shapes/routes_all.json)
+Structure:
+`
+{ route_number (str) : [ "stations" : [ {"name": str, "street": str, "district": str, "coords": [float, float] }, ... ] ] }
+`
+* All stations by routes - [stations.json](https://github.com/TimKozak/Lviv_Transport/blob/main/jsons/shapes/stations.json)
+
+Structure:
+`
+{station_id (str) : { "routes": [ route_id (str), route_id (str), ... ], "name": str, "street": str, "district": str, "coords": [float, float] }
+`
+
+***
