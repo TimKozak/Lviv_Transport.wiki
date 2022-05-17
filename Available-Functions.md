@@ -4,7 +4,7 @@
 Functions contained in the module allow to find missing coordinates for public transport stops in the data.
 
 
-##№ [missed_coord_generators/fill_missing_coords.py](https://github.com/TimKozak/Lviv_Transport/blob/main/tools/data_tools/missed_coord_generators/fill_missing_coords.py)
+### [missed_coord_generators/fill_missing_coords.py](https://github.com/TimKozak/Lviv_Transport/blob/main/tools/data_tools/missed_coord_generators/fill_missing_coords.py)
 Functions contained in the module allow to fill missing coordinates for public transport stops in the data.
 
 ### [build_routes.py](https://github.com/TimKozak/Lviv_Transport/blob/main/tools/data_tools/build_routes.py)
@@ -57,6 +57,8 @@ Functions contained in the module allow to fill missing coordinates for public t
 - find_within_10m(x, y, df)
 - get_df_lst(filename="stop3.csv")
 
+The above functions filter public transport stops. Having the list of routes, each one represented as a list of stops, iterate through every stop in a route. If the stop is the only point in the radius of 10 metres, it is added to the filtered stops list.
+
 ### [shapes_converter.py](https://github.com/TimKozak/Lviv_Transport/blob/main/tools/data_tools/shapes_converter.py)
 
 - read_file(filename)
@@ -75,8 +77,7 @@ The above functions convert data from csv into json format.
 - transform_routes(routes, count=None)
 - visualize_graph(routes)
 
-//image
-
+The above functions build a technical graph of the public transport routes.
 
 ### [coverage.py](https://github.com/TimKozak/Lviv_Transport/blob/main/tools/graph_tools/coverage.py)
 - display_coverage()
@@ -102,6 +103,12 @@ The above functions convert data from csv into json format.
 
 ### [gmap_plot.py](https://github.com/TimKozak/Lviv_Transport/blob/main/tools/graph_tools/gmap_plot.py)
 
+Generated an HTML file with a graph visualization.
+
+<img src="https://github.com/TimKozak/Lviv_Transport/blob/main/images/graph.jpg" width="400" />
+
+
+
 ### [isochrones.py](https://github.com/TimKozak/Lviv_Transport/blob/main/tools/graph_tools/isochrones.py)
 
 - def plot_isochrone_map(routes: list, radius=8, save_map=True)
@@ -116,19 +123,33 @@ The above functions convert data from csv into json format.
 
     Form list of routes from a json file.
 
-// json part
+```
+routes, names = retrieve_routes()
+print(routes[12])
+```
+
+```
+[(49.78793, 24.0168), (49.7881, 24.01501), (49.79261, 24.016), (49.79471, 24.01647), (49.798, 24.01719), (49.80168, 24.01804), (49.80192, 24.01799), (49.80199, 24.01724), (49.80223, 24.01483), (49.80232, 24.01473), (49.80238, 24.01409)]
+```
 
 ### [retrieve_traffic.py](https://github.com/TimKozak/Lviv_Transport/blob/main/tools/graph_tools/retrieve_traffic.py)
 
 - get_info(point)
 
-//json part
+```
+data = get_info((49.79804897912645, 24.0173781631986))
+points = data['flowSegmentData']['coordinates']['coordinate'][:5]
+for point in points:
+    print(point)
+```
 
-### [route_isochrones.py](https://github.com/TimKozak/Lviv_Transport/blob/tito/tools/graph_tools/route_isochrones.py)
-
-- def gen_layer(route)
-
-//image
+```
+{'latitude': 49.76954833444993, 'longitude': 24.014383220117168}
+{'latitude': 49.76961004905914, 'longitude': 24.01438187901266}
+{'latitude': 49.771146934026454, 'longitude': 24.014347010295467}
+{'latitude': 49.771731684574966, 'longitude': 24.01432957593687}
+{'latitude': 49.772512171028055, 'longitude': 24.014308118264722}
+```
 
 <hr>
 
