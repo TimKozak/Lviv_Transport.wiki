@@ -1,32 +1,21 @@
 ## CSVs
-### missed_geo_information.csv
-Information on the stations with missing coordinates gathred using GeoCoding API
-Structure:
-...
 
-### shape.csv
+### [shape.csv](https://github.com/TimKozak/Lviv_Transport/blob/main/data/shape.csv)
 Shape of Lviv Public Transport Network
-Structure:
-...
+Columns: 
+* shape_id - Route ID
+* shape_pt_lat - Latitude of points on a route
+* shape_pt_lon - Longitude of points on a route
+* shape_pt_sequence - Order number within a route
+* shape_dist_traveled - Distance between the first element of route and current
 
+***
 
-### stations.csv
-Coordinates of Lviv Public Transport Stops
-Structure:
-...
-
-## JSONs
-### shapes.json
-Json version of the shape of Lviv Public Transport Network
-Structure:
-...
-
-### stations.json
-Json version of Lviv Public Transport Stops coordinates
-Structure:
-...
-
-### shapes_routes.json
-Json with Lviv Network shapes and stations combined
-Structure:
-...
+### [shape.csv](https://github.com/TimKozak/Lviv_Transport/blob/main/data/shape.csv)
+Shape of Lviv Public Transport Network
+Columns: 
+* shape_id - Route ID
+* shape_pt_lat - Latitude of points on a route
+* shape_pt_lon - Longitude of points on a route
+* shape_pt_sequence - Order number within a route
+* shape_dist_traveled - Distance between the first element of route and current
