@@ -74,3 +74,12 @@ Structure:
 `
 
 ***
+
+### [Stations](https://github.com/TimKozak/Lviv_Transport/blob/main/jsons/traffic)
+Traffic records of Lviv Public Transport Network - [response_traffic.json](https://github.com/TimKozak/Lviv_Transport/blob/main/jsons/traffic/response_traffic.json)
+
+Structure:
+`
+{ "flowSegmentData" : { "frc": str, "currentSpeed": int, "freeFlowSpeed": int, "currentTravelTime: int, "freeFlowTravelTime": int, "confidence": float, "roadClosure": bool, "coordinates": { "coordinate": [ {"latitude: float, "longitude": float } ] } } }
+`
+
