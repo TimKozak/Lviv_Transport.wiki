@@ -45,12 +45,5 @@ Shape of Lviv Public Transport Network including
 * Pure shapes - [pure_shapes.json](https://github.com/TimKozak/Lviv_Transport/blob/main/jsons/shapes/pure_shapes.json)
 
 `
-{
-  route_number (string): [
-    latitude (float)
-    longitude (float)
-    distance_traveled (float)
-    station_name (null / str)
-    ]
-}
+{ route_number (string) : [ latitude (float), longitude (float), distance_traveled (float), station_name (null / str) ] }
 `
