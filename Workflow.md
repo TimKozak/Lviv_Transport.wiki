@@ -1,7 +1,7 @@
 ## Project connection
 To extract the last code version, the following steps should be conducted:
 1. Enter the folder where the project will be placed
-2. In the command line, enter 'git clone {link to the repository}' which will copy the project to the local environment.
+2. In the command line, enter `git clone {link to the repository}` which will copy the project to the local environment.
 
 ## Data extraction
 ### Initial processing
