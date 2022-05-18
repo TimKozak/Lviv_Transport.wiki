@@ -163,7 +163,7 @@ for point in points:
 
 - change_keys(data, direction="forward")
 
-    Change the number of the route to distinguish the direction of the route (adds > to the end of route's name if the direction is forward and < otherwise.
+    Change the number of the route to distinguish the direction of the route (adds **>** to the end of route's name if the direction is forward and **<** otherwise.
 
 - create_graph(data)
 
