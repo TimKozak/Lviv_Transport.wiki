@@ -11,6 +11,9 @@ After gathering data in the form of [Input Data](https://github.com/TimKozak/Lvi
 In case gathered data has missing coordinates, process your CSVs using `find_missing_coords.py` followed by `fill_missing_coords.py`. 
 
 ## Graph construction
+Having JSON generated in the **initial processing** which represents each route of the transport system, the process of the construction can be started. First thing which needs to be done is dividing this JSON into 2 JSONs where first will represent routes in the [forward direction](https://github.com/TimKozak/Lviv_Transport/blob/main/jsons/shapes/shapes_routes_even.json) and second in the [backward direction](https://github.com/TimKozak/Lviv_Transport/blob/main/jsons/shapes/shapes_routes_odd.json).
+
+For further tranformations responsible module `construct_graph.py` in this [folder](https://github.com/TimKozak/Lviv_Transport/tree/main/models/graph).
 
 ## Graph testing
 
