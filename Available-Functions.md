@@ -80,7 +80,7 @@ The above functions convert data from csv into json format.
 The above functions build a technical graph of the public transport routes.
 
 ### [coverage.py](https://github.com/TimKozak/Lviv_Transport/blob/main/tools/graph_tools/coverage.py)
-- display_coverage()
+- display_coverage(routes, central_point, radius)
 
     Generate a folium map, depicting coverage of the city with public transport stops.
 
