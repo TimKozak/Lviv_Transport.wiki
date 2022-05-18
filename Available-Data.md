@@ -1,4 +1,5 @@
 # [Input Data (CSVs)](https://github.com/TimKozak/Lviv_Transport/tree/main/data)
+Note: This data has to be gathered through external sources for every city other than Lviv 
 
 ### [shape.csv](https://github.com/TimKozak/Lviv_Transport/blob/main/data/shape.csv)
 Shape of Lviv Public Transport Network
@@ -36,6 +37,7 @@ Columns:
 ***
 
 # [Output Data (JSONs)](https://github.com/TimKozak/Lviv_Transport/tree/main/jsons)
+Note: Data in this format is generated automatically from CSVs using functions from `json_generator` module
 
 ### [Shapes](https://github.com/TimKozak/Lviv_Transport/blob/main/jsons/shapes)
 Shape of Lviv Public Transport Network including:
