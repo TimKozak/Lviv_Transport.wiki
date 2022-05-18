@@ -13,7 +13,15 @@ In case gathered data has missing coordinates, process your CSVs using `find_mis
 ## Graph construction
 Having JSON generated in the **initial processing** which represents each route of the transport system, the process of the construction can be started. First thing which needs to be done is dividing this JSON into 2 JSONs where first will represent routes in the [forward direction](https://github.com/TimKozak/Lviv_Transport/blob/main/jsons/shapes/shapes_routes_even.json) and second in the [backward direction](https://github.com/TimKozak/Lviv_Transport/blob/main/jsons/shapes/shapes_routes_odd.json).
 
-For further tranformations responsible module `construct_graph.py` in this [folder](https://github.com/TimKozak/Lviv_Transport/tree/main/models/graph).
+For further tranformations will be responsible module `construct_graph.py` in this [folder](https://github.com/TimKozak/Lviv_Transport/tree/main/models/graph).
+
+Each of these JSON files should be converted to the Python dictionary using function `read_routes` from `construct_graph.py` and then function `change_keys` should be applied to both Python dictionaries (it changes the number of the route to distinguish the direction, so it adds **>** to the end of route's name if the direction is forward and **<** otherwise). After, these 2 dictionaries should be united to one dictionary.
+
+The last step of constructing graph is calling the function `create_graph` from `construct_graph.py` with a dictionary received in the previous step as an argument. This function defines what form the graph will obtain, so it is a place where code can be changed for different represantions of the graph. **There are such possibilities**:
+1. To create a binary graph where every 2 neighbor stations of the route are connected with the [edge](https://github.com/TimKozak/Lviv_Transport/blob/main/models/graph/edge.py) of weight 0 and the same stations but on different routes are connected with the edge of the weight 1. This form of graph helps to easily find the number of changes of the routes the person needs to perform for reaching certain station from current station. (**This form is used currently!**)
+2. To create a graph where every 2 neighbor stations of the route are connected with the [edge](https://github.com/TimKozak/Lviv_Transport/blob/main/models/graph/edge.py) of weight which equals distance between these stations. This form helps to run different algorithms for finding the shortest ways from one station to another.
+3. To create a graph where every 2 neighbor stations of the route are connected with the [edge](https://github.com/TimKozak/Lviv_Transport/blob/main/models/graph/edge.py) of weight which equals time needed to pass between these stations considering the traffic. This form helps to run different algorithms with the flows on the graph. This method should be used only after obtaining the traffic flow information between each 2 neighbor stations.
+
 
 ## Graph testing
 
