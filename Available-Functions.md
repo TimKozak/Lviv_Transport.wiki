@@ -158,19 +158,18 @@ for point in points:
 ### [construct_graph.py](https://github.com/TimKozak/Lviv_Transport/blob/main/models/graph/construct_graph.py)
 
 - read_routes(path_to_file)
+    
+    Loads JSON file to the Python dictionary.
+
 - change_keys(data, direction="forward")
-- get_id_from_station_name(station_name)
+
+    Change the number of the route to distinguish the direction of the route (adds > to the end of route's name if the direction is forward and < otherwise.
+
 - create_graph(data)
 
+    The main function where the data of the routes from the Python dictionary pulls to the TransportGraph class where all analysis happens.
+
 The above functions create a weighted graph, where every node is a public transport stop, and every edge is a path between them.
-
-- check_optimality_of_routes(graph, routes)
-
-    Checks how optimal the routes are by comparing them to the best routes found by dijkstra algorithm.
-
-- compare_dijkstra_with_direct(graph, route, station)
-
-    Compares existing routes with the ones found by dijkstra.
 
 ### [edge.py](https://github.com/TimKozak/Lviv_Transport/blob/main/models/graph/edge.py)
 
