@@ -23,7 +23,14 @@ The last step of constructing graph is calling the function `create_graph` from 
 3. To create a graph where every 2 neighbor stations of the route are connected with the [edge](https://github.com/TimKozak/Lviv_Transport/blob/main/models/graph/edge.py) of weight which equals time needed to pass between these stations considering the traffic. This form helps to run different algorithms with the flows on the graph. This method should be used only after obtaining the traffic flow information between each 2 neighbor stations.
 
 
-## Graph testing
+## Graph operations
+After the graph is constructed in chosen represantion there are some [algorithms](https://github.com/TimKozak/Lviv_Transport/blob/main/models/graph/transport_graph.py) which can be performed for this graph:
+* `check_connectivity` which will check the connectivity of the transport system using DFS algorithm.
+* `dijkstra` which will find the shortest path to every station from defined one.
+* `zero_one_bfs` which will find the number of changes of the routes the person needs to perform for reaching the station from defined one (**should be used only in binary represantion of the graph**)
+
+The main function which is used for now is `generate_route_changes_csv` which uses `zero_one_bfs` under the hood. It generates a CSV file with all possible pairs of the stations in the city and the minimum number of changes of the routes needed to perform to reach second station from the first one:
+<img src="https://user-images.githubusercontent.com/72151480/169014296-44dbe1ca-eafc-4da7-a705-8f7406c43142.png" width="400">
 
 ## Isochrone overlay construction
 ### The osmnx approach
