@@ -19,9 +19,30 @@ if __name__ == '__main__':
 After the `plot_isochrone_map` method is launched, the log messages will inform the user about the construction stages and the number of routes that have been processed. The function iterates over each route and collects isochrones for every station within it. Together with the inner method `make_iso_polys` that collects isochrones for a given station, the constructed method is based on the **[examples](https://github.com/gboeing/osmnx-examples)** and the **[documentation](https://osmnx.readthedocs.io/en/stable/osmnx.html)** of the osmnx library.
 Finally, the method returns the isochrone overlay of the city for the further analysis:
 
-<img src="https://user-images.githubusercontent.com/72151480/169014296-44dbe1ca-eafc-4da7-a705-8f7406c43142.png" width="500">
+<img src="https://user-images.githubusercontent.com/72151480/169014296-44dbe1ca-eafc-4da7-a705-8f7406c43142.png" width="400">
 
-Setting the parameter `save_map` as `True` saves the resulting map to the following **[folder](https://github.com/TimKozak/Lviv_Transport/blob/main/images)**
+Setting the parameter `save_map` as `True` saves the resulting map to the following **[folder](https://github.com/TimKozak/Lviv_Transport/blob/main/images)**.
 
 ### The folium approach
+
+To be able to plot a map of city coverage with public transport stops, the folium library must be installed. Run the following in the terminal:
+```
+pip install folium
+```
+After the package is successfully installed, similarly to the previous approach, the `retrieve_routes` method needs to be run to collect the routes and points data. A detailed description of the data type the information gets extracted into can be found in the function's documentation. Then the `display_coverage` method is to be run to generate an HTML-map.
+
+```python
+if __name__ == '__main__':
+    routes, names = retrieve_routes()
+    display_coverage(routes, center_point=(49.8397, 24.0297), radius=10)
+```
+
+The routes are passed to the function in the `routes` variable. The `central_point` parameter is in charge of the view of the map, defining the location where the map will be opened at the start when the function is launched. The `radius` parameter defines the radius of each "point" on the map. The resulting HMTL-file is saved as "coverage_map.html" file to the following **[folder](https://github.com/TimKozak/Lviv_Transport/blob/main/images)**.
+
+An example of the output map is as follows:
+
+<img src="https://github.com/TimKozak/Lviv_Transport/blob/main/images/coverage.png" width="400" />
+
+
+
 
