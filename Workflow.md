@@ -22,5 +22,5 @@ After the `plot_isochrone_map` method is launched, the log messages will inform 
 
 Setting the parameter `save_map` as `True` saves the resulting map to the following [folder](https://github.com/TimKozak/Lviv_Transport/blob/main/images)
 
-##The folium approach
+### The folium approach
 
