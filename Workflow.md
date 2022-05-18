@@ -1,3 +1,8 @@
+## Project connection
+To extract the last code version, the following steps should be conducted:
+1. Enter the folder where the project will be placed
+2. In the command line, enter 'git clone {link to the repository}' which will copy the project to the local environment.
+
 ## Data extraction
 ### Initial processing
 After gathering data in the form of [Input Data](https://github.com/TimKozak/Lviv_Transport/wiki/Available-Data) it should be processed through functions in `json_generator.py` module to get JSON versions for further manipulations. 
