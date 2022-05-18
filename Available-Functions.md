@@ -175,9 +175,11 @@ The above functions create a weighted graph, where every node is a public transp
 ### [edge.py](https://github.com/TimKozak/Lviv_Transport/blob/main/models/graph/edge.py)
 
 ```
+@dataclass(frozen=True)
 class Edge:
     start: StationNode
     end: StationNode
+    distance: float
     weight: float = 1
 ```
 
@@ -186,6 +188,7 @@ The above class represents edges in the transport graph.
 ### [location.py](https://github.com/TimKozak/Lviv_Transport/blob/main/models/graph/location.py)
 
 ```
+@dataclass(frozen=True)
 class Location:
     lat: float = 0.0
     long: float = 0.0
@@ -196,6 +199,7 @@ The above class represents locations in the transport graph.
 ### [node.py](https://github.com/TimKozak/Lviv_Transport/blob/main/models/graph/node.py)
 
 ```
+@dataclass(frozen=True)
 class StationNode:
     location: Location
     name: str = None
@@ -217,14 +221,22 @@ The above class represents the overall transport system graph, having the follow
 
 - check_connectivity(self)
 
-    Checks connectivity of the graph.
+    Checks connectivity of the graph with the help of DFS algorithm.
 
-- _dfs(self, visited, station)
+- generate_route_changes_csv(self)
 
-   Performs DFS (depth-first search) on the graph.
+    Generate the CSV file with all possible pairs of stations in the city with the number of changes of the routes needed to perform for reaching the second station from the first one.
+
+- _dfs(self, start)
+
+   Performs DFS (depth-first search) on the graph starting from the specified node.
 
 - _dijkstra(self, start)
 
-    Performs Dijkstra algorithm on the graph.
+    Performs Dijkstra algorithm on the graph from the specified node (for finding the shortest distances to every node in weighted graph).
+
+- _zero_one_bfs(self, start)
+
+    Performs 01BFS algorithm on the graph from the specified node (for finding the shortest distances to every node in binary weighted graph).
 
 
