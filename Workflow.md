@@ -34,7 +34,7 @@ After the package is successfully installed, similarly to the previous approach,
 ```python
 if __name__ == '__main__':
     routes, names = retrieve_routes()
-    display_coverage(routes, center_point=(49.8397, 24.0297), radius=10)
+    display_coverage(routes, central_point=(49.8397, 24.0297), radius=10)
 ```
 
 The routes are passed to the function in the `routes` variable. The `central_point` parameter is in charge of the view of the map, defining the location where the map will be opened at the start when the function is launched. The `radius` parameter defines the radius of each "point" on the map. The resulting HMTL-file is saved as "coverage_map.html" file to the following **[folder](https://github.com/TimKozak/Lviv_Transport/blob/main/images)**.
