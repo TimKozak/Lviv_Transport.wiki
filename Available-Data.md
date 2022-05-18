@@ -1,4 +1,4 @@
-# [CSVs](https://github.com/TimKozak/Lviv_Transport/tree/main/data)
+# [Input Data (CSVs)](https://github.com/TimKozak/Lviv_Transport/tree/main/data)
 
 ### [shape.csv](https://github.com/TimKozak/Lviv_Transport/blob/main/data/shape.csv)
 Shape of Lviv Public Transport Network
@@ -35,7 +35,7 @@ Columns:
 
 ***
 
-# [JSONs](https://github.com/TimKozak/Lviv_Transport/tree/main/jsons)
+# [Output Data (JSONs)](https://github.com/TimKozak/Lviv_Transport/tree/main/jsons)
 
 ### [Shapes](https://github.com/TimKozak/Lviv_Transport/blob/main/jsons/shapes)
 Shape of Lviv Public Transport Network including:
