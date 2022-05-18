@@ -20,7 +20,7 @@ After the `plot_isochrone_map` method is launched, the log messages will inform 
 
 <img src="https://user-images.githubusercontent.com/72151480/169014296-44dbe1ca-eafc-4da7-a705-8f7406c43142.png" width="500">
 
-Setting the parameter `save_map` as `True` saves the resulting map to the following [folder](https://github.com/TimKozak/Lviv_Transport/blob/main/isochrones)
+Setting the parameter `save_map` as `True` saves the resulting map to the following [folder](https://github.com/TimKozak/Lviv_Transport/blob/main/images)
 
 
 
