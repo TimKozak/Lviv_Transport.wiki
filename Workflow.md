@@ -30,6 +30,7 @@ After the graph is constructed in chosen represantion there are some [algorithms
 * `zero_one_bfs` which will find the number of changes of the routes the person needs to perform for reaching the station from defined one (**should be used only in binary represantion of the graph**)
 
 The main function which is used for now is `generate_route_changes_csv` which uses `zero_one_bfs` under the hood. It generates a CSV file with all possible pairs of the stations in the city and the minimum number of changes of the routes needed to perform to reach second station from the first one:
+
 <img src="https://user-images.githubusercontent.com/72151480/169014296-44dbe1ca-eafc-4da7-a705-8f7406c43142.png" width="400">
 
 ## Isochrone overlay construction
