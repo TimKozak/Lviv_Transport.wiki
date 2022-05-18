@@ -8,7 +8,7 @@
 ### The osmnx approach
 To construct the isochrone map, an osmnx needs to be installed via Anaconda. The following **[source](https://osmnx.readthedocs.io/en/stable/)** describes the process.
 
-After the installation, the `retrieve_routes` method needs to be run to collect the routes and points data. A detailed description of the data type the information gets extracted into can be found in the function's documentation. Then, the `plot_isochrone_map` method receives the data about routes and the k-minutes radius as `routes` and `radius` parameters, respectively.
+After the installation, in the `isochrones.py` module, the `retrieve_routes` method needs to be run to collect the routes and points data. A detailed description of the data type the information gets extracted into can be found in the function's documentation. Then, the `plot_isochrone_map` method receives the data about routes and the k-minutes radius as `routes` and `radius` parameters, respectively.
 
 ```python
 if __name__ == '__main__':
