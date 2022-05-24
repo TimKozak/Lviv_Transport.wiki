@@ -44,8 +44,8 @@
 
 ### [Shapes](https://github.com/TimKozak/Lviv_Transport/blob/main/jsons/shapes)
 Вигляд львівської мережі громадського транспорту, включаючи:
-* Форми непарних маршрутів - [shapes_routes_odd.json(https://github.com/TimKozak/Lviv_Transport/blob/main/jsons/shapes/shapes_routes_odd.json)
-* Форми парних маршрутів - [shapes_routes_even.json(https://github.com/TimKozak/Lviv_Transport/blob/main/jsons/shapes/shapes_routes_even.json)
+* Форми непарних маршрутів - [shapes_routes_odd.json](https://github.com/TimKozak/Lviv_Transport/blob/main/jsons/shapes/shapes_routes_odd.json)
+* Форми парних маршрутів - [shapes_routes_even.json](https://github.com/TimKozak/Lviv_Transport/blob/main/jsons/shapes/shapes_routes_even.json)
 * Усі форми маршрутів - [shapes_routes_all.json](https://github.com/TimKozak/Lviv_Transport/blob/main/jsons/shapes/shapes_routes_all.json)
 * Форми маршрутів без зупинок - [pure_shapes.json](https://github.com/TimKozak/Lviv_Transport/blob/main/jsons/shapes/pure_shapes.json)
 
