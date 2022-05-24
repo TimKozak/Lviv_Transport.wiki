@@ -5,7 +5,7 @@ To extract the last code version, the following steps should be conducted:
 
 ## Data extraction
 ### Initial processing
-After gathering data in the form of [Input Data](https://github.com/TimKozak/Lviv_Transport/wiki/Available-Data) it should be processed through functions in `json_generator.py` module to get JSON versions for further manipulations. 
+After gathering data in the form of [Input Data](https://github.com/TimKozak/Lviv_Transport/wiki/Available-Data-EN) it should be processed through functions in `json_generator.py` module to get JSON versions for further manipulations. 
 
 ### Note: 
 In case gathered data has missing coordinates, process your CSVs using `find_missing_coords.py` followed by `fill_missing_coords.py`. 
