@@ -1,22 +1,23 @@
-## 10-min Isochrone Overlay Generation
-One of the primary research objectives was to construct a 10-min-walk overlay based on a set of all city stations. Two approaches were chosen to solve the aforementioned problem.
+## Створенння 10-хвилинного ізохронного покриття
+Однією з основних цілей дослідження було побудувати 10-хвилинний шар пішої досяжності на основі набору всіх міських станцій. Для вирішення вищезгаданої проблеми було обрано два підходи.
 
-### **Open Street Map (osmnx) approach**
-With the help of the osmnx library, a city was converted to a graph, where all the stations were plotted as primary vertices. Then, based on built-in library methods, a k-minute points set was generated based on what territory a passenger can reach during k minutes from a given station. The obtained points were converted into a polygon to cover the whole area. Finally, the results for each station were combined into one graph and plotted on the resulting map.
+### **Підхід з використанням Open Street Map (osmnx)**
+За допомогою бібліотеки osmnx місто було перетворено на граф, де всі станції були зображені як вершини. Потім, на основі вбудованих методів бібліотеки було створено к-хвилинний набір точок, до яких пасажир може дістатися протягом k хвилин з даної станції. Отримані точки були перетворені в поліном, щоб охопити всю площу. Результати для кожної станції були об’єднані в один граф і нанесені на фінальну карту.
 
-### **Folium approach**
-This method focuses more on the overall coverage of the city with public transport stations. The obtained coordinates of all the city stations were added to the map layer using the folium library. The resulting map displays the relative coverage with the stops, with more saturated colour representing more concentration with the stops areas of the city.
+### **Підхід з використанням Folium**
+Цей метод сфокусований на загальному покритті міста зупинками громадського транспорту. Отримані координати всіх зупинок міста були нанесені на карту за допомогою бібліотеки folium. Отримана карта відображає відносне охоплення зупинками, причому більш насичений колір відображає більшу концентрацію зупинок в районах міста.
 
 
-### **Isochrone Overlay Results**
-With the help of the generated maps described above, five problems (uncovered) in city areas have been detected for further analysis and research.
+### **Результати ізохорного покриття**
+За допомогою вищезгаданих створених карт було виявлено шість неохоплених регіонів у районах міста для подальшого аналізу та дослідження.
 
-## Transport System Simulation
+## Моделювання транспортної системи
 
-### **Transport Connection Analysis**
-One of the primary tasks was to create some recommendations regarding current bus routes in the city and the locations of the stations. Due to the fact of having no information about traffic on each route and the number of people who are using each bus, it was rather hard to give such recommendations (but it is important to mention that the graph model is ready for extension with traffic data). That's why the main idea was to analyze routes and the current location of stations by several changes in the bus a passenger needs to do for reaching a certain station from the current point. Stations that needed at least 3 changes were called "problem pairs". 
+### **Аналіз транспортного сполучення**
+Одним із першочергових завдань було створення рекомендацій щодо розташування станцій та модивфікації поточних автобусних маршрутів у Львові. Через відсутність інформації про завантаженість на кожному маршруті та кількість людей, які користуються кожним автобусом, було досить складно надати такі рекомендації (але важливо зазначити, що модель графу готова до розширення даними про завантаженість). Тому основна ідея полягала в тому, щоб проаналізувати маршрути та поточне розташування станцій за кількома пересадками в автобусі, які необхідно зробити пасажиру, щоб дістатися до певної станції з поточної зупинки. Станції, які потребували принаймні 3-х пересадок, називалися «проблемними парами».
 
-A graph model representing a transport connection in the city was built. Each route was divided into two parts: 2 lists of stations in forwarding and backward directions accordingly. To find the number of changes an individual needs to make to reach the final destination, the 01BFS algorithm was used: it finds the shortest way between 2 nodes in a binary-weighted graph (the weight can only be 0 or 1). In the constructed model, a 0 weight was put for all edges which connect stations from one route (so it means an individual doesn't need to do a change within one route) and put 1 for the imaginary edge between the same station but on a different route (e.g. the first node is a station A on the route 1 and second node is the same station A but on the route 2, so the weight for such edge is 1 which means individual changes the route on this station).
+Побудовано модель графу транспортного сполучення міста. Кожен маршрут був розділений на дві частини: 2 списки станцій у прямому та зворотному напрямках відповідно. Щоб знайти кількість змін, які потрібно зробити та досягти кінцевого пункту призначення, використовувався алгоритм 01BFS: він знаходить найкоротший шлях між 2 вузлами у двійковому зваженому графі (вага може бути лише 0 або 1). У створеній моделі для всіх ребер, які з’єднують станції з одного маршруту, було встановлено вагу 0 (тому це означає, що особі не потрібно робити пересадки в межах одного маршруту). Вагу в розмірі 1 додано для уявного сполучення між тією ж станцією, що веде на інший маршрут (наприклад, перший вузол - це станція А на маршруті 1, а другий вузол - та сама станція А, але на маршруті 2, тому вага для такої станції дорівнює 1, що означає, що особа змінює транспортний засіб на цій станції).
 
-### **Transport System Simulation Results**
-The algorithm returns the number of changes needed to be done between each pair of stations which exist in the city.
+
+### **Результати моделювання транспортної системи**
+Алгоритм повертає кількість пересадок, які необхідно зробити між кожною парою станцій, які існують у місті.
