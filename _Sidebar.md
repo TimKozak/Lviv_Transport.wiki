@@ -3,7 +3,7 @@
 
 ---
 
-## 👨‍🏫 Main
+## 👨‍🏫 Sections
 
 - **[📈 Available Data](https://github.com/TimKozak/Lviv_Transport/wiki/Available-Data-EN)**
 - **[🔧 Available Functions](https://github.com/TimKozak/Lviv_Transport/wiki/Available-Functions-EN)**
