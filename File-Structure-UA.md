@@ -1,4 +1,4 @@
-### Шукайте [Доступні Функції](https://github.com/TimKozak/Lviv_Transport/wiki/Available-Functions-UA) та [Доступні Дані](https://github.com/TimKozak/Lviv_Transport/wiki/Available-Data-UA) для додаткової інформації по кожному модулю або файлу.
+### Переходьте у [Доступні Функції](https://github.com/TimKozak/Lviv_Transport/wiki/Available-Functions-UA) та [Доступні Дані](https://github.com/TimKozak/Lviv_Transport/wiki/Available-Data-UA) для додаткової інформації по кожному модулю або файлу.
 ```
 Lviv_Transport
 
