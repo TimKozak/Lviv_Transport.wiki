@@ -1,31 +1,31 @@
-## Public Transport Analysis Tools
+## Ресурси Для Аналізу Транспортної Системи Міста
 
 ***
 
-### This repository contains:
-* CSV to JSON functions for public transport traffic files
-* OSMNX & FOLIUM area coverage functions 
-* Public transport graph builder functions
-* CSVs & JSONs with public transport stops and routes of Lviv (relevance: May, 2022)
+### Цей Репозиторій містить:
+* Функції перетворення формату CSV в JSON для файлів із даними про трафік громадського транспорту
+* Функції OSMNX & FOLIUM для охоплення території
+* Функції для побудови графу громадського транспорту
+* Файли формату CSV та JSON із зупинками та маршрутами громадського транспорту станом на травень 2022 року
 
 ***
 
-### Motivation:
-This project was created to develop tools to find flaws in Lviv's public transport system and create recommendations on station placements and route changes. Using these tools we proposed 5 new public transport stops to Lviv City Council.
+### Мотивація:
+Цей проект створено для розробки інструментів пошуку недоліків у системі громадського транспорту Львова та створення рекомендацій щодо розміщення зупинок громадського транспорту та зміни маршрутів. За допомогою цих інструментів ми запропонували Львівській міській раді 5 нових зупинок громадського транспорту.
 
 *** 
 
-### Usability:
-Functions can be applied to analyse any city's public transport, given the data in proper formats (look in "Data Description" section)
+### Зручність використання:
+Функції можна застосувати для аналізу мережі громадського транспорту будь-якого міста, надавши дані у відповідних форматах (див. розділ «Опис даних»).
 
 *** 
 
-### Created by IT&BA students of Ukrainian Catholic University:
-* Tim Kozak
-* Vsevolod Archakov
-* Taras Rodzin
-* Mykhailo Kuzmyn
-* Alina Voronina
-* Marta Nahorniuk
-* Olena Karaim
-* Mykola Kryvyi
+### Створено студентами курсу “IT та бізнес-аналітика” Українського Католицького Університету:
+* Тимофій Козак
+* Всеволод Арчаков
+* Тарас Родзін
+* Михайло Кузьмин
+* Аліна Вороніна
+* Марта Нагорнюк
+* Олена Караїм
+* Микола Кривий
