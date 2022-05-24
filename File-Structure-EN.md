@@ -1,4 +1,4 @@
-### Look at [Available Functions](https://github.com/TimKozak/Lviv_Transport/wiki/Available-Functions) and [Available Data](https://github.com/TimKozak/Lviv_Transport/wiki/Available-Data) for more information on every module or file
+### Look at [Available Functions](https://github.com/TimKozak/Lviv_Transport/wiki/Available-Functions-EN) and [Available Data](https://github.com/TimKozak/Lviv_Transport/wiki/Available-Data-EN) for more information on every module or file
 ```
 Lviv_Transport
 
