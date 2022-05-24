@@ -5,6 +5,7 @@
 
 ## 👨‍🏫 Sections
 
+- **[🏠 Home](https://github.com/TimKozak/Lviv_Transport/wiki/Home-EN)**
 - **[📈 Available Data](https://github.com/TimKozak/Lviv_Transport/wiki/Available-Data-EN)**
 - **[🔧 Available Functions](https://github.com/TimKozak/Lviv_Transport/wiki/Available-Functions-EN)**
 - **[📂 File Structure](https://github.com/TimKozak/Lviv_Transport/wiki/File-Structure-EN)**
