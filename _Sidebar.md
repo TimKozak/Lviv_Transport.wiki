@@ -5,9 +5,9 @@
 
 # 👨‍🏫 Sections
 
-- ## [🏠 Home](https://github.com/TimKozak/Lviv_Transport/wiki/Home-UA)
-- ## [📈 Available Data](https://github.com/TimKozak/Lviv_Transport/wiki/Available-Data-UA)
-- ## [🔧 Available Functions](https://github.com/TimKozak/Lviv_Transport/wiki/Available-Functions-UA)
-- ## [📂 File Structure](https://github.com/TimKozak/Lviv_Transport/wiki/File-Structure-UA)
-- ## [🔬 Research Results](https://github.com/TimKozak/Lviv_Transport/wiki/Research-Results-UA)
-- ## [💡 Workflow](https://github.com/TimKozak/Lviv_Transport/wiki/Workflow-UA)
+- ## [🏠 Домашня](https://github.com/TimKozak/Lviv_Transport/wiki/Home-UA)
+- ## [📈 Доступні Дані](https://github.com/TimKozak/Lviv_Transport/wiki/Available-Data-UA)
+- ## [🔧 Доступні Функції](https://github.com/TimKozak/Lviv_Transport/wiki/Available-Functions-UA)
+- ## [📂 Файлова Структура](https://github.com/TimKozak/Lviv_Transport/wiki/File-Structure-UA)
+- ## [🔬 Результати Дослідження](https://github.com/TimKozak/Lviv_Transport/wiki/Research-Results-UA)
+- ## [💡 Процес Роботи](https://github.com/TimKozak/Lviv_Transport/wiki/Workflow-UA)
