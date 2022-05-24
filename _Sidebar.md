@@ -3,7 +3,7 @@
 
 ---
 
-# 👨‍🏫 Sections
+# 👨‍🏫 Розділи
 
 - ## [🏠 Домашня](https://github.com/TimKozak/Lviv_Transport/wiki/Home-UA)
 - ## [📈 Доступні Дані](https://github.com/TimKozak/Lviv_Transport/wiki/Available-Data-UA)
