@@ -1,23 +1,27 @@
-## Project connection
-To extract the last code version, the following steps should be conducted:
-1. Enter the folder where the project will be placed
-2. In the command line, enter `git clone {link to the repository}` which will copy the project to the local environment.
+## Під'єднання до проекту
+Щоб отримати останню версію коду, слід виконати такі дії:
+1. Введіть шлях до теки, де буде розміщено проект
+2. У командному рядку введіть git clone {лінк на репозиторій}, який скопіює проект у локальне середовище.
 
-## Data extraction
-### Initial processing
-After gathering data in the form of [Input Data](https://github.com/TimKozak/Lviv_Transport/wiki/Available-Data) it should be processed through functions in `json_generator.py` module to get JSON versions for further manipulations. 
 
-### Note: 
-In case gathered data has missing coordinates, process your CSVs using `find_missing_coords.py` followed by `fill_missing_coords.py`. 
+## Вилучення даних
+### Початкова обробка
+Після збору даних у вигляді [Вхідних Даних](https://github.com/TimKozak/Lviv_Transport/wiki/Available-Data-UA) їх слід обробити за допомогою функцій модуля `json_generator.py`, щоб отримати версії JSON для подальшої роботи.
 
-## Graph construction
-Having JSON generated in the **initial processing** which represents each route of the transport system, the process of the construction can be started. First thing which needs to be done is dividing this JSON into 2 JSONs where first will represent routes in the [forward direction](https://github.com/TimKozak/Lviv_Transport/blob/main/jsons/shapes/shapes_routes_even.json) and second in the [backward direction](https://github.com/TimKozak/Lviv_Transport/blob/main/jsons/shapes/shapes_routes_odd.json).
+### Примітка: 
+Якщо у зібраних даних відсутні координати, обробіть файли CSV за допомогою методів `find_missing_coords.py`, а потім `fill_missing_coords.py`. 
 
-For further tranformations will be responsible module `construct_graph.py` in this [folder](https://github.com/TimKozak/Lviv_Transport/tree/main/models/graph).
+## Побудова графу
+Після створення JSON під час **початкової обробки**, який представляє кожен маршрут транспортної системи, можна розпочати процес побудови. Перше, що потрібно зробити, це розділити цей JSON на два JSON-и, де перший представлятиме маршрути в [прямому напрямку](https://github.com/TimKozak/Lviv_Transport/blob/main/jsons/shapes/shapes_routes_even.json), а другий — у [зворотному напрямку](https://github.com/TimKozak/Lviv_Transport/blob/main/jsons/shapes/shapes_routes_odd.json).
 
-Each of these JSON files should be converted to the Python dictionary using function `read_routes` from `construct_graph.py` and then function `change_keys` should be applied to both Python dictionaries (it changes the number of the route to distinguish the direction, so it adds **>** to the end of route's name if the direction is forward and **<** otherwise). After, these 2 dictionaries should be united to one dictionary.
+За подальші перетворення відповідатиме модуль `construct_graph.py` у цій папці [папці(https://github.com/TimKozak/Lviv_Transport/tree/main/models/graph).
 
-The last step of constructing graph is calling the function `create_graph` from `construct_graph.py` with a dictionary received in the previous step as an argument. This function defines what form the graph will obtain, so it is a place where code can be changed for different represantions of the graph. **There are such possibilities**:
+Кожен із цих JSON-файлів слід конвертувати до словника Python за допомогою функції `read_routes` із модулю `construct_graph.py`, а потім функцію `change_keys` слід застосувати до обох словників Python (вона змінює номер маршруту, щоб розрізняти напрямок, тому додає **>** до кінця назви маршруту, якщо напрямок прямий і **<** в іншому випадку). Після цього ці два словники мають бути об’єднані в один словник.
+
+Останнім кроком побудови графіка є виклик функції `create_graph` із `construct_graph.py` зі словником, отриманим на попередньому кроці (він вказується до функції у вигляді аргументу). Ця функція визначає, яку форму отримає граф, тому це місце, де можна змінити код для різних представлень графа. 
+
+**Є наступні шляхи**:
+
 1. To create a binary graph where every 2 neighbor stations of the route are connected with the [edge](https://github.com/TimKozak/Lviv_Transport/blob/main/models/graph/edge.py) of weight 0 and the same stations but on different routes are connected with the edge of the weight 1. This form of graph helps to easily find the number of changes of the routes the person needs to perform for reaching certain station from current station. (**This form is used currently!**)
 2. To create a graph where every 2 neighbor stations of the route are connected with the [edge](https://github.com/TimKozak/Lviv_Transport/blob/main/models/graph/edge.py) of weight which equals distance between these stations. This form helps to run different algorithms for finding the shortest ways from one station to another.
 3. To create a graph where every 2 neighbor stations of the route are connected with the [edge](https://github.com/TimKozak/Lviv_Transport/blob/main/models/graph/edge.py) of weight which equals time needed to pass between these stations considering the traffic. This form helps to run different algorithms with the flows on the graph. This method should be used only after obtaining the traffic flow information between each 2 neighbor stations.
