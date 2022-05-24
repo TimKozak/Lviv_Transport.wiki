@@ -1,4 +1,4 @@
-| [![EN](https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/us.png)](https://github.com/TimKozak/Lviv_Transport/wiki/Home-EN) | [![UA](https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/ua.png)](https://github.com/TimKozak/Lviv_Transport/wiki/Home-UA) |
+| [![EN](https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/uk.png)](https://github.com/TimKozak/Lviv_Transport/wiki/Home-EN) | [![UA](https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/ua.png)](https://github.com/TimKozak/Lviv_Transport/wiki/Home-UA) |
 | -------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
 
 ---
