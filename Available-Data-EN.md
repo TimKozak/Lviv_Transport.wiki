@@ -3,6 +3,7 @@
 
 ### [shape.csv](https://github.com/TimKozak/Lviv_Transport/blob/main/data/shape.csv)
 Shape of Lviv Public Transport Network
+
 Columns: 
 * shape_id - Route ID
 * shape_pt_lat - Latitude of points on a route
@@ -14,6 +15,7 @@ Columns:
 
 ### [stations.csv](https://github.com/TimKozak/Lviv_Transport/blob/main/data/stations.csv)
 Stations of Lviv Public Transport Network (with route directions)
+
 Columns: 
 * route_number - Route ID
 * name - Station name
@@ -27,6 +29,7 @@ Columns:
 
 ### [stops.csv](https://github.com/TimKozak/Lviv_Transport/blob/main/data/stops.csv)
 Stations of Lviv Public Transport Network (with codes)
+
 Columns: 
 * stop_code - Route ID
 * stop_name - Station name
