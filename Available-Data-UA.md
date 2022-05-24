@@ -3,6 +3,7 @@
 
 ### [shape.csv](https://github.com/TimKozak/Lviv_Transport/blob/main/data/shape.csv)
 Форма мережі громадського транспорту Львова
+
 Колонки:
 * shape_id - ID маршруту
 * shape_pt_lat - Широта точки на маршруті
@@ -14,6 +15,7 @@
 
 ### [stations.csv](https://github.com/TimKozak/Lviv_Transport/blob/main/data/stations.csv)
 Станції львівської мережі громадського транспорту (із напрямками маршруту)
+
 Колонки:
 * route_number - ID маршруту
 * name - назва зупинки
