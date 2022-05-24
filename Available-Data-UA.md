@@ -57,23 +57,23 @@
 ***
 
 ### [Stations](https://github.com/TimKozak/Lviv_Transport/blob/main/jsons/stations)
-Stations of Lviv Public Transport Network including:
-* Odd stations - [routes_odd.json](https://github.com/TimKozak/Lviv_Transport/blob/main/jsons/stations/routes_odd.json)
-* Even stations - [routes_even.json](https://github.com/TimKozak/Lviv_Transport/blob/main/jsons/stations/routes_even.json)
+Зупинки львівської мережі громадського транспорту, включаючи:
+* Непарні зупинки - [routes_odd.json](https://github.com/TimKozak/Lviv_Transport/blob/main/jsons/stations/routes_odd.json)
+* Парні зупинки - [routes_even.json](https://github.com/TimKozak/Lviv_Transport/blob/main/jsons/stations/routes_even.json)
 
-Structure:
+Структура:
 `
 { route_number (str) : [ station_name (str), station_name (str), ... ] }
 `
 * All routes by stations - [routes_all.json](https://github.com/TimKozak/Lviv_Transport/blob/main/jsons/stations/routes_all.json)
 
-Structure:
+Структура:
 `
 { route_number (str) : [ "stations" : [ {"name": str, "street": str, "district": str, "coords": [float, float] }, ... ] ] }
 `
 * All stations by routes - [stations.json](https://github.com/TimKozak/Lviv_Transport/blob/main/jsons/stations/stations.json)
 
-Structure:
+Структура:
 `
 {station_id (str) : { "routes": [ route_id (str), route_id (str), ... ], "name": str, "street": str, "district": str, "coords": [float, float] }
 `
@@ -81,9 +81,9 @@ Structure:
 ***
 
 ### [Traffic](https://github.com/TimKozak/Lviv_Transport/blob/main/jsons/traffic)
-Traffic records of Lviv Public Transport Network - [response_traffic.json](https://github.com/TimKozak/Lviv_Transport/blob/main/jsons/traffic/response_traffic.json)
+Записи дорожнього руху львівської мережі громадського транспорту - [response_traffic.json](https://github.com/TimKozak/Lviv_Transport/blob/main/jsons/traffic/response_traffic.json)
 
-Structure:
+Структура:
 `
 { "flowSegmentData" : { "frc": str, "currentSpeed": int, "freeFlowSpeed": int, "currentTravelTime: int, "freeFlowTravelTime": int, "confidence": float, "roadClosure": bool, "coordinates": { "coordinate": [ {"latitude: float, "longitude": float } ] } } }
 `
