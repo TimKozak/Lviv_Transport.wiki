@@ -28,4 +28,4 @@ Functions can be applied to analyse any city's public transport, given the data 
 * Alina Voronina
 * Marta Nahorniuk
 * Olena Karaim
-* Mykola Kryvyi
+* Mykola Kryvyi (translator)
