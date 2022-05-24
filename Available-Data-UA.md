@@ -4,35 +4,35 @@
 ### [shape.csv](https://github.com/TimKozak/Lviv_Transport/blob/main/data/shape.csv)
 Форма мережі громадського транспорту Львова
 Колонки:
-shape_id - ID маршруту
-shape_pt_lat - Широта точки на маршруті
-shape_pt_lon - Довгота точки на маршруті
-shape_pt_sequence - Order number within a route
-shape_dist_traveled - Відстань між першим елементом маршрутом та поточним
+* shape_id - ID маршруту
+* shape_pt_lat - Широта точки на маршруті
+* shape_pt_lon - Довгота точки на маршруті
+* shape_pt_sequence - Order number within a route
+* shape_dist_traveled - Відстань між першим елементом маршрутом та поточним
 
 ***
 
 ### [stations.csv](https://github.com/TimKozak/Lviv_Transport/blob/main/data/stations.csv)
 Станції львівської мережі громадського транспорту (із напрямками маршруту)
 Колонки:
-route_number - ID маршруту
-name - назва зупинки
-street - повна адреса вулиці
-latitude - широта зупинки
-longitude - довгота зупинки
-odd - булевий ідентифікатор напрямку маршруту
-district - район, в якому лежить маршрут
+* route_number - ID маршруту
+* name - назва зупинки
+* street - повна адреса вулиці
+* latitude - широта зупинки
+* longitude - довгота зупинки
+* odd - булевий ідентифікатор напрямку маршруту
+* district - район, в якому лежить маршрут
 
 ***
 
 ### [stops.csv](https://github.com/TimKozak/Lviv_Transport/blob/main/data/stops.csv)
 Станції львівської мережі громадського транспорту (із кодами)
 Колонки:
-stop_code - ID маршруту
-stop_name - назва зупинки
-stop_desc - повна адреса вулиці
-latitude - широта зупинки
-longitude - довгота зупинки
+* stop_code - ID маршруту
+* stop_name - назва зупинки
+* stop_desc - повна адреса вулиці
+* latitude - широта зупинки
+* longitude - довгота зупинки
 
 ***
 
