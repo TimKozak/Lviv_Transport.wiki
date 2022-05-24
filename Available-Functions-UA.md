@@ -1,54 +1,54 @@
 ## tools/data_tools
 
 ### [missed_coord_generators/find_missing_coords.py](https://github.com/TimKozak/Lviv_Transport/blob/main/tools/data_tools/missed_coord_generators/find_missing_coords.py)
-Functions contained in the module allow to find missing coordinates for public transport stops in the data.
+Функції, що містяться в модулі, дозволяють знайти в даних відсутні координати зупинок громадського транспорту.
 
 
 ### [missed_coord_generators/fill_missing_coords.py](https://github.com/TimKozak/Lviv_Transport/blob/main/tools/data_tools/missed_coord_generators/fill_missing_coords.py)
-Functions contained in the module allow to fill missing coordinates for public transport stops in the data.
+Функції, що містяться в модулі, дозволяють заповнити дані відсутні координати зупинок громадського транспорту.
 
 ### [build_routes.py](https://github.com/TimKozak/Lviv_Transport/blob/main/tools/data_tools/build_routes.py)
 
 - get_transporters_from_mp()
 
-    Extracts all transporters from moovitapp.com
+    Дістати перевізників з moovitapp.com
 
 - get_routes(url)
 
-    Gets url to the page with route's all stations.
+    Отримати URL-адресу сторінки з усіх станцій маршруту.
 
 - get_route_station(url)
 
-    Extracts stations from the given route.
+    Дістати зупинки з даного маршруту.
 
 - get_tran_type(id)
 
-    Check transport's type.
+    Перевірити тип транспорту.
 
 - get_route_name(url)
 
-    Extracts routes name together with transport's type.
+    Дістати назви маршрутів разом із типом транспорту.
 
 - get_data()
 
-    Extracts all routes together with their stations.
+    Дістати всі маршрути разом із їхніми станціями.
 
 ### [json_generator.py](https://github.com/TimKozak/Lviv_Transport/blob/main/tools/data_tools/json_generator.py)
 - read_file(filename)
 
-    Get information from csv file as a list.
+    Отримати інформацію з .csv файлу у вигляді списку.
 
 - generate_coord_view_json(rows)
 
-    Generates a view on unique coordinates.
+    Згенерувати вигляд за унікальними координатами.
 
 - generate_route_view_json(rows)
 
-    Generates a view on unique stations.
+    Згенерувати вигляд за унікальними зупинками.
 
 - stations_without_coords(stations_dict)
 
-    Finds stations without coordinates.
+    Знайти зупинки без координат.
 
 
 ### [route_json.py](https://github.com/TimKozak/Lviv_Transport/blob/main/tools/data_tools/route_json.py)
@@ -57,14 +57,14 @@ Functions contained in the module allow to fill missing coordinates for public t
 - find_within_10m(x, y, df)
 - get_df_lst(filename="stop3.csv")
 
-The above functions filter public transport stops. Having the list of routes, each one represented as a list of stops, iterate through every stop in a route. If the stop is the only point in the radius of 10 metres, it is added to the filtered stops list.
+Перераховані вище функції фільтрують зупинки громадського транспорту. Маючи список маршрутів, кожен з яких представлений у вигляді списку зупинок, функції перебирають кожну зупинку маршруту. Якщо зупинка є єдиною точкою в радіусі 10 метрів, вона додається до списку зупинок, що був попередньо відфільтрований.
 
 ### [shapes_converter.py](https://github.com/TimKozak/Lviv_Transport/blob/main/tools/data_tools/shapes_converter.py)
 
 - read_file(filename)
 - convert_shapes_to_json(shapes)
 
-The above functions convert data from csv into json format.
+Наведені вище функції перетворюють дані з csv у формат json.
 
 
 <hr>
@@ -77,12 +77,12 @@ The above functions convert data from csv into json format.
 - transform_routes(routes, count=None)
 - visualize_graph(routes)
 
-The above functions build a technical graph of the public transport routes.
+Наведені вище функції будують технічний графік маршрутів громадського транспорту.
 
 ### [coverage.py](https://github.com/TimKozak/Lviv_Transport/blob/main/tools/graph_tools/coverage.py)
 - display_coverage(routes, central_point, radius)
 
-    Generate a folium map, depicting coverage of the city with public transport stops.
+    Згенерувати folium карту із зображенням покриття міста зупинками громадського транспорту.
 
 <img src="https://github.com/TimKozak/Lviv_Transport/blob/main/images/coverage.png" width="400" />
 
@@ -91,11 +91,11 @@ The above functions build a technical graph of the public transport routes.
 
 - generate_map(n)
 
-    Generate a folium map, depicting coverage of the city with traffic, based on the coordinates of the public transport stops of each route.
+    Згенерувати фоліум-карту із зображенням транспортного покриття міста на основі <n> координат зупинок громадського транспорту кожного маршруту.
 
 - display_traffic(datalist, map)
 
-    Display traffic based on traffic points from <datalist> on the folium map <map>.
+    Відобразити трафік на основі точок руху з <datalist> на карті folium <map>.
 
 <img src="https://github.com/TimKozak/Lviv_Transport/blob/main/images/display_traffic.png" width="400" />
 
