@@ -103,7 +103,7 @@
 
 ### [gmap_plot.py](https://github.com/TimKozak/Lviv_Transport/blob/main/tools/graph_tools/gmap_plot.py)
 
-Generated an HTML file with a graph visualization.
+Генерує HTML-файл із візуалізацією графіка.
 
 <img src="https://github.com/TimKozak/Lviv_Transport/blob/main/images/graph.jpg" width="400" />
 
@@ -113,7 +113,7 @@ Generated an HTML file with a graph visualization.
 
 - def plot_isochrone_map(routes: list, radius=8, save_map=True)
 
-    Given a set of coordinates generates a k-minute-walk coverage map built from isochrones.
+    Отримуючи на вхід набір координат, генерує карту охоплення к-хвилинної ходьби, побудовану з ізохрон.
 
 <img src="https://github.com/TimKozak/Lviv_Transport/blob/main/images/isochrones.jpg" width="400" />
 
@@ -121,7 +121,7 @@ Generated an HTML file with a graph visualization.
 
 - retrieve_routes()
 
-    Form list of routes from a json file.
+    Сформувати список маршрутів з файлу json.
 
 ```
 routes, names = retrieve_routes()
@@ -159,17 +159,17 @@ for point in points:
 
 - read_routes(path_to_file)
     
-    Loads JSON file to the Python dictionary.
+    Завантажити файл JSON до словника Python.
 
 - change_keys(data, direction="forward")
 
-    Change the number of the route to distinguish the direction of the route (adds **>** to the end of route's name if the direction is forward and **<** otherwise.
+    Змінити номер маршруту, щоб розрізняти напрямок маршруту (додає **>** до кінця назви маршруту, якщо напрямок прямий, і **<** в іншому випадку).
 
 - create_graph(data)
 
-    The main function where the data of the routes from the Python dictionary pulls to the TransportGraph class where all analysis happens.
+    Основна функція, де дані маршрутів зі словника Python перетягуються в клас TransportGraph, де відбувається весь аналіз.
 
-The above functions create a weighted graph, where every node is a public transport stop, and every edge is a path between them.
+Наведені вище функції створюють зважений граф, де кожен вузол є зупинкою громадського транспорту, а кожне ребро — це шлях між ними.
 
 ### [edge.py](https://github.com/TimKozak/Lviv_Transport/blob/main/models/graph/edge.py)
 
@@ -182,7 +182,7 @@ class Edge:
     weight: float = 1
 ```
 
-The above class represents edges in the transport graph.
+Наведений вище клас представляє ребра в транспортному графі.
 
 ### [location.py](https://github.com/TimKozak/Lviv_Transport/blob/main/models/graph/location.py)
 
@@ -193,7 +193,7 @@ class Location:
     long: float = 0.0
 ```
 
-The above class represents locations in the transport graph.
+Вищенаведений клас представляє локації в транспортному графі.
 
 ### [node.py](https://github.com/TimKozak/Lviv_Transport/blob/main/models/graph/node.py)
 
@@ -204,7 +204,7 @@ class StationNode:
     name: str = None
 ```
 
-The above class represents station nodes in the transport graph.
+Наведений вище клас представляє вузли зупинки у транспортному графі.
 
 ### [transport_graph.py](https://github.com/TimKozak/Lviv_Transport/blob/main/models/graph/transport_graph.py)
 
@@ -212,30 +212,30 @@ The above class represents station nodes in the transport graph.
 class TransportGraph
 ```
 
-The above class represents the overall transport system graph, having the following methods:
+Наведений вище клас представляє загальний граф транспортної системи, що має такі методи:
 
 - _process_edges(self, edges)
 
-    Processes the edges, returning the adjacency list and the list of all stations.
+    Обробити ребра, повертаючи список суміжності та список усіх зупинок.
 
 - check_connectivity(self)
 
-    Checks connectivity of the graph with the help of DFS algorithm.
+    Перевірити зв'язність графа за допомогою алгоритму пошуку в глибину (DFS).
 
 - generate_route_changes_csv(self)
 
-    Generate the CSV file with all possible pairs of stations in the city with the number of changes of the routes needed to perform for reaching the second station from the first one.
+    Згенерувати файл CSV з усіма можливими парами станцій міста з кількістю змін маршрутів, необхідних для досягнення однієї станції з іншої.
 
 - _dfs(self, start)
 
-   Performs DFS (depth-first search) on the graph starting from the specified node.
+   Виконати DFS (пошук у глибину) на графі, починаючи з вказаного вузла.
 
 - _dijkstra(self, start)
 
-    Performs Dijkstra algorithm on the graph from the specified node (for finding the shortest distances to every node in weighted graph).
+    Виконати алгоритм Дейкстри на графі від зазначеного вузла (для знаходження найкоротших відстаней до кожного вузла у зваженому графі).
 
 - _zero_one_bfs(self, start)
 
-    Performs 01BFS algorithm on the graph from the specified node (for finding the shortest distances to every node in binary weighted graph).
+    Виконати алгоритм 01BFS на графі від зазначеного вузла (для знаходження найкоротших відстаней до кожного вузла в двійковому зваженому графі).
 
 
