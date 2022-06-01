@@ -39,8 +39,9 @@
 
 ***
 
-### [route_changes.csv](https://github.com/TimKozak/Lviv_Transport/blob/main/data/route_changes.csv)
+### [route_changes.csv](https://github.com/TimKozak/Lviv_Transport/blob/main/data/add_district_and_distance.py)
 Датасет пересадок між кожною парою станцій у Львові
+Примітка: цей файл може бути згенерований за допомогою модуля `add_district_and_distance.py`
 
 Колонки:
 * from - Початкова станція
