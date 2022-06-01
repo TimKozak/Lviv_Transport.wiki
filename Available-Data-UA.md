@@ -40,7 +40,7 @@
 ***
 
 ### [route_changes.csv](https://github.com/TimKozak/Lviv_Transport/blob/main/data/route_changes.csv)
-Датасет пересадок між кожною парою станцій у ЛЬвові
+Датасет пересадок між кожною парою станцій у Львові
 
 Колонки:
 * from - Початкова станція
