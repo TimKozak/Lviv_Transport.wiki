@@ -246,3 +246,6 @@ class TransportGraph
 
     Знайти всі пари вершин в графі, між якими дистанція становить менше ніж 500 метрів.
 
+### [add_district_and_distance.py](https://github.com/TimKozak/Lviv_Transport/blob/main/models/graph/add_district_and_distance.py)
+
+Запустивши цей модуль можна згенерувати файл з пересадками `route_changes_districts.csv`
