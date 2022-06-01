@@ -39,6 +39,13 @@
 
 ***
 
+### [route_changes.csv](https://github.com/TimKozak/Lviv_Transport/blob/main/data/route_changes.csv)
+Датасет пересадок між кожною парою станцій у ЛЬвові
+
+Колонки:
+* stop_code - ID маршруту
+ДОРОБИТИИИИИ
+
 # [Згенеровані Дані (JSONs)](https://github.com/TimKozak/Lviv_Transport/tree/main/jsons)
 ### Примітка: дані в цьому форма автоматично згенеровані з даних у форматі CSV використовуючи функції з модуля json_generator
 
