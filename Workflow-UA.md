@@ -14,7 +14,7 @@
 ## Побудова графу
 Після створення JSON під час **початкової обробки**, який представляє кожен маршрут транспортної системи, можна розпочати процес побудови. Перше, що потрібно зробити, це розділити цей JSON на два JSON-и, де перший представлятиме маршрути в [прямому напрямку](https://github.com/TimKozak/Lviv_Transport/blob/main/jsons/shapes/shapes_routes_even.json), а другий — у [зворотному напрямку](https://github.com/TimKozak/Lviv_Transport/blob/main/jsons/shapes/shapes_routes_odd.json).
 
-За подальші перетворення відповідатиме модуль `construct_graph.py` у цій папці [папці(https://github.com/TimKozak/Lviv_Transport/tree/main/models/graph).
+За подальші перетворення відповідатиме модуль `construct_graph.py` у цій [папці](https://github.com/TimKozak/Lviv_Transport/tree/main/models/graph).
 
 Кожен із цих JSON-файлів слід конвертувати до словника Python за допомогою функції `read_routes` із модулю `construct_graph.py`, а потім функцію `change_keys` слід застосувати до обох словників Python (вона змінює номер маршруту, щоб розрізняти напрямок, тому додає **>** до кінця назви маршруту, якщо напрямок прямий і **<** в іншому випадку). Після цього ці два словники мають бути об’єднані в один словник.
 
