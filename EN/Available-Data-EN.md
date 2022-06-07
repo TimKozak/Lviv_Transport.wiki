@@ -37,6 +37,22 @@ Columns:
 * latitude - Latitude of a station
 * longitude - Longitude of a station
 
+### [route_changes.csv](https://github.com/TimKozak/Lviv_Transport/blob/main/data/add_district_and_distance.py)
+Stations of Lviv Public Transport Network (with route directions)
+
+Columns: 
+
+* from - Starting station
+* from_lat - Latitude of the starting station
+* from_long - Longtitude of the starting station
+* to - Destination station
+* to_lat - Latitude of the destination station
+* to_long - Longtitude of the destination station
+* changes - Number of changes for the trip
+* distance - Distance between two stations
+* from_district - District of the starting station
+* to_district - District of the destination station
+
 ***
 
 # [Output Data (JSONs)](https://github.com/TimKozak/Lviv_Transport/tree/main/jsons)
