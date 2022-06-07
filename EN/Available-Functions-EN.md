@@ -226,6 +226,10 @@ The above class represents the overall transport system graph, having the follow
 
     Generate the CSV file with all possible pairs of stations in the city with the number of changes of the routes needed to perform for reaching the second station from the first one.
 
+- add_edges_for_close_stations(self)
+
+    Add edges connecting the vertices between which the distance is less than 500 meters.
+
 - _dfs(self, start)
 
    Performs DFS (depth-first search) on the graph starting from the specified node.
@@ -238,4 +242,10 @@ The above class represents the overall transport system graph, having the follow
 
     Performs 01BFS algorithm on the graph from the specified node (for finding the shortest distances to every node in binary weighted graph).
 
+- _get_close_pairs(self, threshold)
 
+    Find all pairs of vertices in the graph between which the distance is less than 500 meters.
+
+### [add_district_and_distance.py](https://github.com/TimKozak/Lviv_Transport/blob/main/models/graph/add_district_and_distance.py)
+
+By running this module you can generate a file with changes called `route_changes_districts.csv`
